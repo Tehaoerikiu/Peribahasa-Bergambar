@@ -1,0 +1,46 @@
+{
+  "associatedLayout": "Lv1",
+  "name": "Stick",
+  "events": [
+    {
+      "type": "BuiltinCommonInstructions::ForEach",
+      "object": "Clue_ingame",
+      "conditions": [
+        {
+          "type": {
+            "value": "NumberObjectVariable"
+          },
+          "parameters": [
+            "Star",
+            "ID",
+            "=",
+            "Clue_ingame.ID"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "Sticker::Sticker::Stick"
+          },
+          "parameters": [
+            "Star",
+            "Sticker",
+            "Clue_ingame",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "DebuggerTools::ConsoleLog"
+          },
+          "parameters": [
+            "Star.ID",
+            "",
+            ""
+          ]
+        }
+      ]
+    }
+  ]
+}
